@@ -1,0 +1,17 @@
+
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    table-layout: auto;
+}
+.dashboard-table th, .dashboard-table td {
+    border: 1px solid #000;
+    padding: 10px;
+    text-align: center;
+    word-wrap: break-word;
+    white-space: normal;
+}
+.dashboard-table th {
+    background-color: #f5f5f5;
+}
